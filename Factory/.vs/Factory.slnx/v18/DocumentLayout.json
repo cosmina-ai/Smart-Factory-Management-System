@@ -7,16 +7,20 @@
       "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice-roxana\\proiect-github\\factory\\machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice-roxana\\proiect-github\\factory\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice-roxana\\proiect-github\\factory\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice-roxana\\proiect-github\\factory\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice-roxana\\proiect-github\\factory\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice-roxana\\proiect-github\\factory\\machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice-roxana\\proiect-github\\factory\\machinepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -34,19 +38,33 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 5,
+          "SelectedChildIndex": 4,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 3,
+              "Title": "Enum.cs",
+              "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Enum.cs",
+              "RelativeDocumentMoniker": "Enum.cs",
+              "ToolTip": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Enum.cs",
+              "RelativeToolTip": "Enum.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAmwCAAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T08:11:42.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Machine.cs",
               "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Machine.cs",
               "RelativeDocumentMoniker": "Machine.cs",
               "ToolTip": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Machine.cs",
               "RelativeToolTip": "Machine.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-30T07:51:58.061Z"
+              "WhenOpened": "2026-06-30T07:51:58.061Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -58,43 +76,21 @@
               "RelativeToolTip": "Menu.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-29T11:52:58.338Z"
+              "WhenOpened": "2026-06-29T11:52:58.338Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Product.cs",
-              "RelativeDocumentMoniker": "Product.cs",
-              "ToolTip": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Product.cs",
-              "RelativeToolTip": "Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-29T10:49:02.364Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MachinePart.cs",
-              "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\MachinePart.cs",
-              "RelativeDocumentMoniker": "MachinePart.cs",
-              "ToolTip": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\MachinePart.cs",
-              "RelativeToolTip": "MachinePart.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-29T10:55:15.027Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "Employee.cs",
               "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Employee.cs",
               "RelativeDocumentMoniker": "Employee.cs",
               "ToolTip": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Employee.cs",
               "RelativeToolTip": "Employee.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAAGAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-29T10:41:45.308Z"
+              "WhenOpened": "2026-06-29T10:41:45.308Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -104,9 +100,41 @@
               "RelativeDocumentMoniker": "Program.cs",
               "ToolTip": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Program.cs",
               "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-29T10:32:51.007Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "MachinePart.cs",
+              "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\MachinePart.cs",
+              "RelativeDocumentMoniker": "MachinePart.cs",
+              "ToolTip": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\MachinePart.cs",
+              "RelativeToolTip": "MachinePart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:55:15.027Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Product.cs",
+              "RelativeDocumentMoniker": "Product.cs",
+              "ToolTip": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Product.cs",
+              "RelativeToolTip": "Product.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAcwLUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T10:49:02.364Z",
               "EditorCaption": ""
             }
           ]
