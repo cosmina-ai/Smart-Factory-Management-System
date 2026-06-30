@@ -1,0 +1,15 @@
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\bin\Debug\net10.0\AutomotiveFactory.exe
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\bin\Debug\net10.0\AutomotiveFactory.deps.json
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\bin\Debug\net10.0\AutomotiveFactory.runtimeconfig.json
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\bin\Debug\net10.0\AutomotiveFactory.dll
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\bin\Debug\net10.0\AutomotiveFactory.pdb
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\obj\Debug\net10.0\AutomotiveFactory.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\obj\Debug\net10.0\AutomotiveFactory.AssemblyInfoInputs.cache
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\obj\Debug\net10.0\AutomotiveFactory.AssemblyInfo.cs
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\obj\Debug\net10.0\AutomotiveFactory.csproj.CoreCompileInputs.cache
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\obj\Debug\net10.0\AutomotiveFactory.sourcelink.json
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\obj\Debug\net10.0\AutomotiveFactory.dll
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\obj\Debug\net10.0\refint\AutomotiveFactory.dll
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\obj\Debug\net10.0\AutomotiveFactory.pdb
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\obj\Debug\net10.0\AutomotiveFactory.genruntimeconfig.cache
+C:\Users\training\Desktop\SummerPractice2026_Cosmina\SmartFactory\Smart-Factory-Management-System\AutomotiveFactory\obj\Debug\net10.0\ref\AutomotiveFactory.dll
