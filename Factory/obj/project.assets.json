@@ -8,24 +8,19 @@
     "net10.0": []
   },
   "packageFolders": {
-    "C:\\Users\\training\\.nuget\\packages\\": {},
-    "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
+    "C:\\Users\\training\\.nuget\\packages\\": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Factory.csproj",
+      "projectUniqueName": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\Factory.csproj",
       "projectName": "Factory",
-      "projectPath": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\Factory.csproj",
+      "projectPath": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\Factory.csproj",
       "packagesPath": "C:\\Users\\training\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\training\\Desktop\\SummerPractice-Roxana\\Proiect-github\\Factory\\obj\\",
+      "outputPath": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\obj\\",
       "projectStyle": "PackageReference",
-      "fallbackFolders": [
-        "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
-      ],
       "configFilePaths": [
         "C:\\Users\\training\\AppData\\Roaming\\NuGet\\NuGet.Config",
-        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
       "originalTargetFrameworks": [
