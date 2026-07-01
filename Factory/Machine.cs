@@ -8,8 +8,8 @@ namespace Factory
     {
         private int Id = -1;
         private string Name;
-        private MachineCondition Condition;
-        private readonly MachineStatus Status;
+        public MachineCondition Condition;
+        public MachineStatus Status;
         public MachinePart[] Parts;
         public Machine(int id, string name, MachineCondition condition)
         {

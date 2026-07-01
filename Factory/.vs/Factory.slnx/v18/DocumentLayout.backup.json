@@ -3,8 +3,24 @@
   "WorkspaceRootPath": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice2026_cosmina\\smartfactory\\smart-factory-management-system\\factory\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice2026_cosmina\\smartfactory\\smart-factory-management-system\\factory\\machinepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:machinepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice2026_cosmina\\smartfactory\\smart-factory-management-system\\factory\\machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice2026_cosmina\\smartfactory\\smart-factory-management-system\\factory\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice2026_cosmina\\smartfactory\\smart-factory-management-system\\factory\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice2026_cosmina\\smartfactory\\smart-factory-management-system\\factory\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -13,22 +29,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice2026_cosmina\\smartfactory\\smart-factory-management-system\\factory\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice2026_cosmina\\smartfactory\\smart-factory-management-system\\factory\\enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:enum.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice2026_cosmina\\smartfactory\\smart-factory-management-system\\factory\\machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:machine.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice2026_cosmina\\smartfactory\\smart-factory-management-system\\factory\\machinepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:machinepart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|c:\\users\\training\\desktop\\summerpractice2026_cosmina\\smartfactory\\smart-factory-management-system\\factory\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{A6E105A2-B742-9DD9-135A-0418B48C9698}|Factory.csproj|solutionrelative:employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -37,12 +37,12 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "DockedWidth": 256,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "Enum.cs",
               "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\Enum.cs",
               "RelativeDocumentMoniker": "Enum.cs",
@@ -50,23 +50,25 @@
               "RelativeToolTip": "Enum.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAAmwCAAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-30T08:11:42.83Z"
+              "WhenOpened": "2026-06-30T08:11:42.83Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 2,
               "Title": "Machine.cs",
               "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\Machine.cs",
               "RelativeDocumentMoniker": "Machine.cs",
               "ToolTip": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\Machine.cs",
               "RelativeToolTip": "Machine.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAAlAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAOAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-30T07:51:58.061Z"
+              "WhenOpened": "2026-06-30T07:51:58.061Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "Menu.cs",
               "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\Menu.cs",
               "RelativeDocumentMoniker": "Menu.cs",
@@ -78,19 +80,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 0,
               "Title": "Employee.cs",
               "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\Employee.cs",
               "RelativeDocumentMoniker": "Employee.cs",
-              "ToolTip": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\Employee.cs",
-              "RelativeToolTip": "Employee.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHcAAAAGAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\Employee.cs*",
+              "RelativeToolTip": "Employee.cs*",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAUwKgAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-29T10:41:45.308Z"
+              "WhenOpened": "2026-06-29T10:41:45.308Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
@@ -103,7 +106,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 1,
               "Title": "MachinePart.cs",
               "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\MachinePart.cs",
               "RelativeDocumentMoniker": "MachinePart.cs",
@@ -111,23 +114,24 @@
               "RelativeToolTip": "MachinePart.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAGEAAABaAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-29T10:55:15.027Z"
+              "WhenOpened": "2026-06-29T10:55:15.027Z",
+              "EditorCaption": ""
             }
           ]
         },
         {
-          "DockedWidth": 200,
+          "DockedWidth": 144,
           "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\Product.cs",
               "RelativeDocumentMoniker": "Product.cs",
               "ToolTip": "C:\\Users\\training\\Desktop\\SummerPractice2026_Cosmina\\SmartFactory\\Smart-Factory-Management-System\\Factory\\Product.cs",
               "RelativeToolTip": "Product.cs",
-              "ViewState": "AgIAANEAAAAAAAAAAAAcwLUAAAAHAAAAAAAAAA==",
+              "ViewState": "AgIAAF8AAAAAAAAAAAAQwGsAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-29T10:49:02.364Z",
               "EditorCaption": ""
